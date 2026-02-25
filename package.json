@@ -1,0 +1,11 @@
+{
+  "name": "@franciscojsc/meu-pacote-fatorial",
+  "version": "1.0.0",
+  "description": "Um pacote simples para calcular fatorial",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Francisco Chaves",
+  "license": "MIT"
+}
